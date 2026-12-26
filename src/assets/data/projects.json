@@ -478,10 +478,10 @@
   {
     "id": "cake-inventory-app",
     "name": "Patito’s Patisserie",
-    "year": 2025,
+    "year": 2026,
     "category": "Web Platforms",
     "teaser": "Brand and storefront",
-    "summary": "Brand, duck and bilingual storefront for a cookie shop, with an admin the owner runs alone.",
+    "summary": "Brand, duck and bilingual storefront for a cookie and pastry shop, with an admin the owner runs alone.",
     "tags": [
       "JavaScript",
       "Workers",
@@ -489,7 +489,7 @@
       "Branding"
     ],
     "cardArt": "/v2/card-art/cake",
-    "subtitle": "A brand, a duck and a bilingual storefront for a small-batch Mexican-inspired cookie shop.",
+    "subtitle": "A brand, a duck and a bilingual storefront for a made-to-order, Mexican-inspired cookie and pastry shop.",
     "snapshot": {
       "role": {
         "value": "Solo designer & developer",
@@ -497,7 +497,7 @@
       },
       "team": {
         "value": "Solo",
-        "detail": "Jun–Jul 2025"
+        "detail": "Jun–Aug 2026"
       },
       "stack": [
         "JavaScript",
@@ -525,8 +525,8 @@
       }
     ],
     "problem": {
-      "heading": "A bakery whose menu changes every Friday can’t wait on a developer.",
-      "body": "Patito’s sells small-batch, Mexican-inspired cookies (horchata, Abuelita hot chocolate, churro) baked to order, with a new batch every Friday. The owner needed a site that felt like the brand, worked in English and Spanish, and could change week to week without anyone touching code.",
+      "heading": "A bakery whose menu keeps changing can’t wait on a developer.",
+      "body": "Patito’s makes Mexican-inspired cookies and pastries to order (horchata, Abuelita hot chocolate, churro) and delivers them around Bluffton, Hilton Head and Okatie, SC, Wednesday to Sunday. The owner needed a site that felt like the brand, worked in English and Spanish, and could change week to week without anyone touching code.",
       "constraints": [
         "Non-technical owner",
         "Weekly menu",
@@ -573,7 +573,7 @@
     ],
     "reflection": {
       "worked": "Building the site on design tokens from day one. It’s what made “the owner can change the look” a simple feature instead of a rewrite.",
-      "differently": "Validate the business before building the full platform. The bakery didn’t move past the idea stage, so I’d launch a simple menu page and order form first, and add the platform once orders came in."
+      "differently": "Validate the business before building the full platform. The bakery launched as a concept with a few orders, so I’d start with a simple menu page and order form, and add the platform as orders grew."
     }
   },
   {

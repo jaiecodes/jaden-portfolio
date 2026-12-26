@@ -41,12 +41,12 @@ export const ProjectPage = () => {
     <PageFrame theme="projects" fixedFireflies>
       <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
         <h1 className="type-h1 text-gradient bg-[image:var(--theme-title)] pb-1 lg:uppercase">Projects</h1>
-        <div className="flex gap-3">
+        <div className="flex min-w-0 gap-3 lg:flex-1 lg:justify-end">
           <SearchField
             value={f.query}
             onChange={f.setQuery}
             placeholder={width >= 1024 ? "Search projects or tech (e.g. Unreal)" : "Search"}
-            className="flex-1 lg:w-[400px] lg:flex-none"
+            className="min-w-0 flex-1 lg:max-w-[400px]"
           />
           <div className="hidden lg:block">
             <Button onClick={() => f.setSort(nextSort)} title={`Sort: ${SORT_LABELS[nextSort]} next`}>
